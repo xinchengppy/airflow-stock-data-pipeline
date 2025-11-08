@@ -1,0 +1,5 @@
+project:
+    name: airflow-projects
+
+postgres:
+  port: 5433
